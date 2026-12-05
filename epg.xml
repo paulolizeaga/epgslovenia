@@ -26,7 +26,7 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261205071500 +0200" stop="20261205091500 +0200" channel="sk1.delo.si">
-    <title lang="sl">07:15 Nogomet (M): Aluminij - Mura, Prva liga Telemach 2026/27</title>
+    <title lang="sl">Nogomet (M): Aluminij - Mura, Prva liga Telemach 2026/27</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261205091500 +0200" stop="20261205110000 +0200" channel="sk1.delo.si">
@@ -78,8 +78,8 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261205210000 +0200" stop="20261205230000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet (M): Barcelona - Celta Vigo, Španska liga 2026/27</title>
-    <category lang="sl">Šport • Nogomet</category>
+    <title lang="sl">21:00 Nogomet (M): Barcelona - Celta Vigo, Španska liga 2026/27</title>
+    <category lang="sl">Šport • Nogomet Najbolj spektakularno prvenstvo na svetu ponuja obračun, ki ga ne smete zamuditi.</category>
   </programme>
   <programme start="20261205230000 +0200" stop="20261205231500 +0200" channel="sk1.delo.si">
     <title lang="sl">Odbojka (M): Panvita Pomgra - Calcit Volley, Prva odbojkarska liga 2026/27, 1. DOL</title>
@@ -546,7 +546,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261205070000 +0200" stop="20261205090000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">07:00 Hokej na ledu (M): Olimpija - Black Wings, ICE Hockey League 2026/2027</title>
+    <title lang="sl">Hokej na ledu (M): Olimpija - Black Wings, ICE Hockey League 2026/2027</title>
     <category lang="sl">Šport • Hokej</category>
   </programme>
   <programme start="20261205090000 +0200" stop="20261205105500 +0200" channel="sporttv1.delo.si">
@@ -594,7 +594,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261205202500 +0200" stop="20261205223000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet (M): Hannover 96 - Hertha B., 2. Bundesliga 2026/2027</title>
+    <title lang="sl">20:25 Nogomet (M): Hannover 96 - Hertha B., 2. Bundesliga 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261205223000 +0200" stop="20261205224500 +0200" channel="sporttv1.delo.si">
