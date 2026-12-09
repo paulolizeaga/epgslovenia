@@ -22,8 +22,8 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261209024500 +0200" stop="20261209044500 +0200" channel="sk1.delo.si">
-    <title lang="sl">02:45 Nogomet (M): B. München - Slavia Prague, UEFA Liga prvakov 2026/27</title>
-    <category lang="sl">Šport • Nogomet Za veliki pokal se borijo najboljši evropski klubi in najboljši nogometaši na svetu.</category>
+    <title lang="sl">Nogomet (M): B. München - Slavia Prague, UEFA Liga prvakov 2026/27</title>
+    <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261209044500 +0200" stop="20261209063000 +0200" channel="sk1.delo.si">
     <title lang="sl">Košarka (M): Igokea - ALBA, FIBA Liga prvakov 2026/27, Skupina G</title>
@@ -550,7 +550,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261209030000 +0200" stop="20261209050000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">03:00 Košarka (M): Siauliai - Frankfurt, Eurocup 2026/2027, Skupina B</title>
+    <title lang="sl">Košarka (M): Siauliai - Frankfurt, Eurocup 2026/2027, Skupina B</title>
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261209050000 +0200" stop="20261209070000 +0200" channel="sporttv1.delo.si">
@@ -569,13 +569,13 @@
     <title lang="sl">Košarka (M): Bahcesehir - Botevgrad, Eurocup 2026/2027, Skupina D</title>
     <category lang="sl">Šport • Košarka</category>
   </programme>
-  <programme start="20261209130000 +0200" stop="20261209150000 +0200" channel="sporttv1.delo.si">
+  <programme start="20261209130000 +0200" stop="20261209145500 +0200" channel="sporttv1.delo.si">
     <title lang="sl">Nogomet (M): Olimpija - Koper, Prva liga Telemach 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
-  <programme start="20261209150000 +0200" stop="20261209170000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Košarka (M): PAOK - Bosna S., Eurocup 2026/2027, Skupina D</title>
-    <category lang="sl">Šport • Košarka</category>
+  <programme start="20261209145500 +0200" stop="20261209170000 +0200" channel="sporttv1.delo.si">
+    <title lang="sl">Floorball (M): Nemčija - Slovenija, Svetovno prvenstvo 2026,</title>
+    <category lang="sl">Šport • Ostalo</category>
   </programme>
   <programme start="20261209170000 +0200" stop="20261209181500 +0200" channel="sporttv1.delo.si">
     <title lang="sl">Paralimpijski</title>
@@ -590,7 +590,7 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261209200000 +0200" stop="20261209220000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Košarka (M): Jerusalem - Cedevita, Eurocup 2026/2027, Skupina A</title>
+    <title lang="sl">20:00 Košarka (M): Jerusalem - Cedevita, Eurocup 2026/2027, Skupina A</title>
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261209220000 +0200" stop="20261209221500 +0200" channel="sporttv1.delo.si">
