@@ -18,7 +18,7 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261212044500 +0200" stop="20261212064500 +0200" channel="sk1.delo.si">
-    <title lang="sl">04:45 Nogomet (M): Al Ittihad - Al Ahli, Savdska Pro liga 2026/27</title>
+    <title lang="sl">Nogomet (M): Al Ittihad - Al Ahli, Savdska Pro liga 2026/27</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261212064500 +0200" stop="20261212071500 +0200" channel="sk1.delo.si">
@@ -82,8 +82,8 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261212210000 +0200" stop="20261212230000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet (M): Real Betis - Racing S., Španska liga 2026/27</title>
-    <category lang="sl">Šport • Nogomet</category>
+    <title lang="sl">21:00 Nogomet (M): Real Betis - Racing S., Španska liga 2026/27</title>
+    <category lang="sl">Šport • Nogomet Najbolj spektakularno prvenstvo na svetu ponuja obračun, ki ga ne smete zamuditi.</category>
   </programme>
   <programme start="20261212230000 +0200" stop="20261212231500 +0200" channel="sk1.delo.si">
     <title lang="sl">Evropska liga in Konferenčna liga</title>
@@ -550,7 +550,7 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261212050000 +0200" stop="20261212070000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">05:00 Nogomet (M): Olimpija - Koper, Prva liga Telemach 2026/2027</title>
+    <title lang="sl">Nogomet (M): Olimpija - Koper, Prva liga Telemach 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261212070000 +0200" stop="20261212085500 +0200" channel="sporttv1.delo.si">
@@ -618,7 +618,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261213105500 +0200" stop="20261213130000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Floorball: Svetovno prvenstvo</title>
+    <title lang="sl">Floorball: Svetovno prvenstvo: Slovenija - Norveška</title>
     <category lang="sl">Šport • Ostalo</category>
   </programme>
   <programme start="20261213130000 +0200" stop="20261213132500 +0200" channel="sporttv1.delo.si">
@@ -642,7 +642,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261213213000 +0200" stop="20261213223000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Floorball: Svetovno prvenstvo: Finale</title>
+    <title lang="sl">Floorball: Svetovno prvenstvo: Švedska - Češka</title>
     <category lang="sl">Šport • Ostalo</category>
   </programme>
   <programme start="20261213223000 +0200" stop="20261213233000 +0200" channel="sporttv1.delo.si">
@@ -718,7 +718,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261215010000 +0200" stop="20261215030000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Floorball: Svetovno prvenstvo: Finale</title>
+    <title lang="sl">Floorball: Svetovno prvenstvo: Švedska - Češka</title>
     <category lang="sl">Šport • Ostalo</category>
   </programme>
   <programme start="20261215030000 +0200" stop="20261215050000 +0200" channel="sporttv1.delo.si">
