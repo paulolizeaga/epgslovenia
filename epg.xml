@@ -9,78 +9,6 @@
     <display-name lang="sl">SPORTTV1</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/en/1/1b/%C5%A0port_TV_%28Slovenia%29.png?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=original" />
   </channel>
-  <programme start="20261214000000 +0200" stop="20261214020000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Odbojka: Svetovno klubsko prvenstvo za ženske: Finale: TBA</title>
-    <category lang="sl">Šport • Odbojka</category>
-  </programme>
-  <programme start="20261214020000 +0200" stop="20261214023000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Peta četrtina 2026/2027</title>
-    <category lang="sl">Šport • Informativna oddaja</category>
-  </programme>
-  <programme start="20261214023000 +0200" stop="20261214043000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet (M): Hibernian - Rangers FC, Škotski ligaški pokal 2026/27</title>
-    <category lang="sl">Šport • Nogomet</category>
-  </programme>
-  <programme start="20261214043000 +0200" stop="20261214060000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Rokomet (M): Wetzlar - SG Flensburg, Bundesliga 2026/27</title>
-    <category lang="sl">Šport • Rokomet</category>
-  </programme>
-  <programme start="20261214060000 +0200" stop="20261214074500 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet (M): PAOK - Panthinaikos, Grška liga 2026/27</title>
-    <category lang="sl">Šport • Nogomet</category>
-  </programme>
-  <programme start="20261214074500 +0200" stop="20261214091500 +0200" channel="sk1.delo.si">
-    <title lang="sl">07:45 Košarka (M): Burgos - Barcelona, Španska liga 2026/27</title>
-    <category lang="sl">Šport • Košarka</category>
-  </programme>
-  <programme start="20261214091500 +0200" stop="20261214094500 +0200" channel="sk1.delo.si">
-    <title lang="sl">TV prodaja</title>
-    <category lang="sl">Propagandni program • TV prodaja</category>
-  </programme>
-  <programme start="20261214094500 +0200" stop="20261214113000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Košarka (M): Heat - NY Knicks, NBA 2026/27</title>
-    <category lang="sl">Šport • Košarka</category>
-  </programme>
-  <programme start="20261214113000 +0200" stop="20261214120000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Liga prvakov: Magazin</title>
-    <category lang="sl">Šport • Informativna oddaja</category>
-  </programme>
-  <programme start="20261214120000 +0200" stop="20261214134500 +0200" channel="sk1.delo.si">
-    <title lang="sl">Odbojka (Ž): GEN-I Volley - Branik M., 1. DOL 2026/27, 1. DOL</title>
-    <category lang="sl">Šport • Odbojka</category>
-  </programme>
-  <programme start="20261214134500 +0200" stop="20261214154500 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet (M): R. Madrid - Osasuna, Španska liga 2026/27</title>
-    <category lang="sl">Šport • Nogomet</category>
-  </programme>
-  <programme start="20261214154500 +0200" stop="20261214173000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Košarka (M): Oklahoma - Raptors, NBA 2026/27</title>
-    <category lang="sl">Šport • Košarka</category>
-  </programme>
-  <programme start="20261214173000 +0200" stop="20261214180000 +0200" channel="sk1.delo.si">
-    <title lang="sl">TV prodaja</title>
-    <category lang="sl">Propagandni program • TV prodaja</category>
-  </programme>
-  <programme start="20261214180000 +0200" stop="20261214200000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet (M): Malaga - Barcelona, Španska liga 2026/27</title>
-    <category lang="sl">Šport • Nogomet</category>
-  </programme>
-  <programme start="20261214200000 +0200" stop="20261214220000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Pod prečko 2026/2027</title>
-    <category lang="sl">Šport • Informativna oddaja</category>
-  </programme>
-  <programme start="20261214220000 +0200" stop="20261214233000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Odbojka (M): Calcit Volley - ACH Volley, Prva odbojkarska liga 2026/27, 1. DOL</title>
-    <category lang="sl">Šport • Odbojka</category>
-  </programme>
-  <programme start="20261214233000 +0200" stop="20261214234500 +0200" channel="sk1.delo.si">
-    <title lang="sl">Košarka (M): Coruna - Baskonia, Španska liga 2026/27</title>
-    <category lang="sl">Šport • Košarka</category>
-  </programme>
-  <programme start="20261214234500 +0200" stop="20261215010000 +0200" channel="sk1.delo.si">
-    <title lang="sl">SK Special: Intervju Stefan Joksimović</title>
-    <category lang="sl">Šport • Informativna oddaja</category>
-  </programme>
   <programme start="20261215010000 +0200" stop="20261215033000 +0200" channel="sk1.delo.si">
     <title lang="sl">Košarka (M): Magic - Philadelphia, NBA 2026/27</title>
     <category lang="sl">Šport • Košarka</category>
@@ -102,8 +30,8 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261215084500 +0200" stop="20261215104500 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet (M): Atletico M. - Valencia, Španska liga 2026/27</title>
-    <category lang="sl">Šport • Nogomet</category>
+    <title lang="sl">08:45 Nogomet (M): Atletico M. - Valencia, Španska liga 2026/27</title>
+    <category lang="sl">Šport • Nogomet Najbolj spektakularno prvenstvo na svetu ponuja obračun, ki ga ne smete zamuditi.</category>
   </programme>
   <programme start="20261215104500 +0200" stop="20261215111500 +0200" channel="sk1.delo.si">
     <title lang="sl">TV prodaja</title>
@@ -529,73 +457,85 @@
     <title lang="sl">Evropska liga in Konferenčna liga</title>
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
-  <programme start="20261220234500 +0200" stop="20261221014500 +0200" channel="sk1.delo.si">
+  <programme start="20261220234500 +0200" stop="20261221000000 +0200" channel="sk1.delo.si">
     <title lang="sl">Nogomet: Španska liga: Novinci: Yassir Zabiri</title>
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
-  <programme start="20261214013000 +0200" stop="20261214030000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Košarka (M): Ilirija - Kranj, Liga OTP banka 2026/2027</title>
+  <programme start="20261221000000 +0200" stop="20261221020000 +0200" channel="sk1.delo.si">
+    <title lang="sl">Nogomet (M): Celta Vigo - Atletico M., Španska liga 2026/27</title>
+    <category lang="sl">Šport • Nogomet</category>
+  </programme>
+  <programme start="20261221020000 +0200" stop="20261221040000 +0200" channel="sk1.delo.si">
+    <title lang="sl">Odbojka: Svetovno klubsko prvenstvo (M): Finale: TBA</title>
+    <category lang="sl">Šport • Odbojka</category>
+  </programme>
+  <programme start="20261221040000 +0200" stop="20261221053000 +0200" channel="sk1.delo.si">
+    <title lang="sl">Rokomet (M): Hannover - Magdeburg, Bundesliga 2026/27</title>
+    <category lang="sl">Šport • Rokomet</category>
+  </programme>
+  <programme start="20261221053000 +0200" stop="20261221073000 +0200" channel="sk1.delo.si">
+    <title lang="sl">Nogomet (M): Rayo V. - Malaga, Španska liga 2026/27</title>
+    <category lang="sl">Šport • Nogomet</category>
+  </programme>
+  <programme start="20261221073000 +0200" stop="20261221083000 +0200" channel="sk1.delo.si">
+    <title lang="sl">ATP: Pregled sezone 2026</title>
+    <category lang="sl">Šport • Informativna oddaja</category>
+  </programme>
+  <programme start="20261221083000 +0200" stop="20261221090000 +0200" channel="sk1.delo.si">
+    <title lang="sl">TV prodaja</title>
+    <category lang="sl">Propagandni program • TV prodaja</category>
+  </programme>
+  <programme start="20261221090000 +0200" stop="20261221093000 +0200" channel="sk1.delo.si">
+    <title lang="sl">Rokomet: 1. SRL (m): Studio pred tekmo Gorenje (V) - Celje P.L.</title>
+    <category lang="sl">Šport • Rokomet</category>
+  </programme>
+  <programme start="20261221093000 +0200" stop="20261221110000 +0200" channel="sk1.delo.si">
+    <title lang="sl">Rokomet (M): Velenje - Celje, 1. NLB liga 2026/27</title>
+    <category lang="sl">Šport • Rokomet</category>
+  </programme>
+  <programme start="20261221110000 +0200" stop="20261221113000 +0200" channel="sk1.delo.si">
+    <title lang="sl">Rokomet: 1. SRL (m): Studio po tekmi Gorenje (V) - Celje P.L.</title>
+    <category lang="sl">Šport • Rokomet</category>
+  </programme>
+  <programme start="20261221113000 +0200" stop="20261221133000 +0200" channel="sk1.delo.si">
+    <title lang="sl">Nogomet (M): Deportivo - R. Madrid, Španska liga 2026/27</title>
+    <category lang="sl">Šport • Nogomet</category>
+  </programme>
+  <programme start="20261221133000 +0200" stop="20261221140000 +0200" channel="sk1.delo.si">
+    <title lang="sl">TV prodaja</title>
+    <category lang="sl">Propagandni program • TV prodaja</category>
+  </programme>
+  <programme start="20261221140000 +0200" stop="20261221154500 +0200" channel="sk1.delo.si">
+    <title lang="sl">Košarka (M): Raptors - Rockets, NBA 2026/27</title>
     <category lang="sl">Šport • Košarka</category>
   </programme>
-  <programme start="20261214030000 +0200" stop="20261214050000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet (M): PSV - Telstar, Nizozemska liga 2026/2027</title>
+  <programme start="20261221154500 +0200" stop="20261221174500 +0200" channel="sk1.delo.si">
+    <title lang="sl">Nogomet (M): Al Riyadh - Al Hilal, Savdska Pro liga 2026/27</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
-  <programme start="20261214050000 +0200" stop="20261214070000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet (M): Borussia M. - E Frankfurt, Bundesliga 2026/2027</title>
-    <category lang="sl">Šport • Nogomet</category>
-  </programme>
-  <programme start="20261214070000 +0200" stop="20261214090000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">07:00 Nogomet (M): B Dortmund - Augsburg, Bundesliga 2026/2027</title>
-    <category lang="sl">Šport • Nogomet</category>
-  </programme>
-  <programme start="20261214090000 +0200" stop="20261214110000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet (M): Ajax - SC Cambuur, Nizozemska liga 2026/2027</title>
-    <category lang="sl">Šport • Nogomet</category>
-  </programme>
-  <programme start="20261214110000 +0200" stop="20261214130000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet (M): Werder B. - B. Leverkusen, Bundesliga 2026/2027</title>
-    <category lang="sl">Šport • Nogomet</category>
-  </programme>
-  <programme start="20261214130000 +0200" stop="20261214150000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Hokej na ledu (M): Olimpija - Vorarlberg, ICE Hockey League 2026/2027</title>
-    <category lang="sl">Šport • Hokej</category>
-  </programme>
-  <programme start="20261214150000 +0200" stop="20261214160000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Ekstremni športi: Cape to Cape: Vrhunci</title>
+  <programme start="20261221174500 +0200" stop="20261221180000 +0200" channel="sk1.delo.si">
+    <title lang="sl">Zlati trenutki YU športa</title>
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
-  <programme start="20261214160000 +0200" stop="20261214174500 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet (M): Hoffenheim - B. München, Bundesliga 2026/2027</title>
+  <programme start="20261221180000 +0200" stop="20261221200000 +0200" channel="sk1.delo.si">
+    <title lang="sl">Nogomet (M): Trabzonspor - Kocaelispor, Turška liga 2026/27</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
-  <programme start="20261214174500 +0200" stop="20261214180000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet: Škotska liga: Vrhunci 18. kola</title>
+  <programme start="20261221200000 +0200" stop="20261221210000 +0200" channel="sk1.delo.si">
+    <title lang="sl">Evropska liga in Konferenčna liga</title>
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
-  <programme start="20261214180000 +0200" stop="20261214190000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet: UEFA Magazin</title>
-    <category lang="sl">Šport • Informativna oddaja</category>
-  </programme>
-  <programme start="20261214190000 +0200" stop="20261214200000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet: Bundesliga: Vrhunci 13. kola</title>
-    <category lang="sl">Šport • Informativna oddaja</category>
-  </programme>
-  <programme start="20261214200000 +0200" stop="20261214220000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Pod prečko</title>
-    <category lang="sl">Šport • Informativna oddaja</category>
-  </programme>
-  <programme start="20261214220000 +0200" stop="20261214230000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nizozemska liga: Vrhunci 16. kola</title>
-    <category lang="sl">Šport • Informativna oddaja</category>
-  </programme>
-  <programme start="20261214230000 +0200" stop="20261214233000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet (M): Mainz - Freiburg, Bundesliga 2026/2027</title>
+  <programme start="20261221210000 +0200" stop="20261221230000 +0200" channel="sk1.delo.si">
+    <title lang="sl">Nogomet (M): Athletic B. - Real Betis, Španska liga 2026/27</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
-  <programme start="20261214233000 +0200" stop="20261215010000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet (M): Ajax - SC Cambuur, Nizozemska liga 2026/2027</title>
-    <category lang="sl">Šport • Nogomet</category>
+  <programme start="20261221230000 +0200" stop="20261221233000 +0200" channel="sk1.delo.si">
+    <title lang="sl">Evropska liga in Konferenčna liga</title>
+    <category lang="sl">Šport • Informativna oddaja</category>
+  </programme>
+  <programme start="20261221233000 +0200" stop="20261222013000 +0200" channel="sk1.delo.si">
+    <title lang="sl">Rokomet (M): THW Kiel - Melsungen, Bundesliga 2026/27</title>
+    <category lang="sl">Šport • Rokomet</category>
   </programme>
   <programme start="20261215010000 +0200" stop="20261215030000 +0200" channel="sporttv1.delo.si">
     <title lang="sl">Floorball (M): Švedska _ Češka , Svetovno prvenstvo 2026</title>
@@ -614,7 +554,7 @@
     <category lang="sl">Šport • Ostalo</category>
   </programme>
   <programme start="20261215090000 +0200" stop="20261215110000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet (M): Werder B. - B. Leverkusen, Bundesliga 2026/2027</title>
+    <title lang="sl">09:00 Nogomet (M): Werder B. - B. Leverkusen, Bundesliga 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261215110000 +0200" stop="20261215130000 +0200" channel="sporttv1.delo.si">
@@ -960,5 +900,65 @@
   <programme start="20261220230000 +0200" stop="20261221010000 +0200" channel="sporttv1.delo.si">
     <title lang="sl">Hokej na ledu (M): Jesenice - Eisbaren, Alpska liga 2026/2027</title>
     <category lang="sl">Šport • Hokej</category>
+  </programme>
+  <programme start="20261221010000 +0200" stop="20261221030000 +0200" channel="sporttv1.delo.si">
+    <title lang="sl">Nogomet (M): Union Berlin - Hoffenheim, Bundesliga 2026/2027</title>
+    <category lang="sl">Šport • Nogomet</category>
+  </programme>
+  <programme start="20261221030000 +0200" stop="20261221050000 +0200" channel="sporttv1.delo.si">
+    <title lang="sl">Nogomet (M): Feyenoord - Twente, Nizozemska liga 2026/2027</title>
+    <category lang="sl">Šport • Nogomet</category>
+  </programme>
+  <programme start="20261221050000 +0200" stop="20261221070000 +0200" channel="sporttv1.delo.si">
+    <title lang="sl">Nogomet (M): Freiburg - Stuttgart, Bundesliga 2026/2027</title>
+    <category lang="sl">Šport • Nogomet</category>
+  </programme>
+  <programme start="20261221070000 +0200" stop="20261221090000 +0200" channel="sporttv1.delo.si">
+    <title lang="sl">Nogomet (M): Aberdeen - Celtic, Škotska liga 2026/2027</title>
+    <category lang="sl">Šport • Nogomet</category>
+  </programme>
+  <programme start="20261221090000 +0200" stop="20261221110000 +0200" channel="sporttv1.delo.si">
+    <title lang="sl">Nogomet (M): B. Leverkusen - E Frankfurt, Bundesliga 2026/2027</title>
+    <category lang="sl">Šport • Nogomet</category>
+  </programme>
+  <programme start="20261221110000 +0200" stop="20261221130000 +0200" channel="sporttv1.delo.si">
+    <title lang="sl">Nogomet (M): Coupe de France - Round: 1/32, Coupe de France</title>
+    <category lang="sl">Šport • Nogomet</category>
+  </programme>
+  <programme start="20261221130000 +0200" stop="20261221150000 +0200" channel="sporttv1.delo.si">
+    <title lang="sl">Nogomet (M): B. München - Werder B., Bundesliga 2026/2027</title>
+    <category lang="sl">Šport • Nogomet</category>
+  </programme>
+  <programme start="20261221150000 +0200" stop="20261221164500 +0200" channel="sporttv1.delo.si">
+    <title lang="sl">Nogomet (M): Leipzig - B Dortmund, Bundesliga 2026/2027</title>
+    <category lang="sl">Šport • Nogomet</category>
+  </programme>
+  <programme start="20261221164500 +0200" stop="20261221184500 +0200" channel="sporttv1.delo.si">
+    <title lang="sl">Hokej na ledu (M): Bolzano - Olimpija, ICE Hockey League 2026/2027</title>
+    <category lang="sl">Šport • Hokej</category>
+  </programme>
+  <programme start="20261221184500 +0200" stop="20261221190000 +0200" channel="sporttv1.delo.si">
+    <title lang="sl">Nogomet: Škotska liga: Vrhunci 19. kola</title>
+    <category lang="sl">Šport • Informativna oddaja</category>
+  </programme>
+  <programme start="20261221190000 +0200" stop="20261221200000 +0200" channel="sporttv1.delo.si">
+    <title lang="sl">Nizozemska liga: Vrhunci 17. kola</title>
+    <category lang="sl">Šport • Informativna oddaja</category>
+  </programme>
+  <programme start="20261221200000 +0200" stop="20261221210000 +0200" channel="sporttv1.delo.si">
+    <title lang="sl">Nogomet: UEFA Magazin</title>
+    <category lang="sl">Šport • Informativna oddaja</category>
+  </programme>
+  <programme start="20261221210000 +0200" stop="20261221220000 +0200" channel="sporttv1.delo.si">
+    <title lang="sl">Nogomet: Bundesliga: Vrhunci 14. kola</title>
+    <category lang="sl">Šport • Informativna oddaja</category>
+  </programme>
+  <programme start="20261221220000 +0200" stop="20261221230000 +0200" channel="sporttv1.delo.si">
+    <title lang="sl">Reli: Abu Dhabi Desert Challenge: Vrhunci</title>
+    <category lang="sl">Šport • Informativna oddaja</category>
+  </programme>
+  <programme start="20261221230000 +0200" stop="20261222010000 +0200" channel="sporttv1.delo.si">
+    <title lang="sl">Nogomet (M): Rangers FC - Hearts, Škotska liga 2026/2027</title>
+    <category lang="sl">Šport • Nogomet</category>
   </programme>
 </tv>
