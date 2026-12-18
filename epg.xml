@@ -38,8 +38,8 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261218121500 +0200" stop="20261218141500 +0200" channel="sk1.delo.si">
-    <title lang="sl">12:15 Nogomet (M): Ajax - Getafe, Konferenčna liga 2026/27</title>
-    <category lang="sl">Šport • Nogomet Od leta 2021 nogometni navdušenci uživajo v Konferenčni ligi, katero organizira UEFA. Zmagovalec lige se v naslednji sezoni uvrsti v Evropsko ligo.</category>
+    <title lang="sl">Nogomet (M): Ajax - Getafe, Konferenčna liga 2026/27</title>
+    <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261218141500 +0200" stop="20261218144500 +0200" channel="sk1.delo.si">
     <title lang="sl">TV prodaja</title>
@@ -70,7 +70,7 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261218220000 +0200" stop="20261218224500 +0200" channel="sk1.delo.si">
-    <title lang="sl">Evroliga: Pregled 17. kroga</title>
+    <title lang="sl">22:00 Evroliga: Pregled 17. kroga</title>
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261218224500 +0200" stop="20261218233000 +0200" channel="sk1.delo.si">
@@ -578,7 +578,7 @@
     <category lang="sl">Šport • Hokej</category>
   </programme>
   <programme start="20261218123000 +0200" stop="20261218133000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">12:30 Nogomet: Bundesliga: Vrhunci 13. kola</title>
+    <title lang="sl">Nogomet: Bundesliga: Vrhunci 13. kola</title>
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261218133000 +0200" stop="20261218153000 +0200" channel="sporttv1.delo.si">
@@ -606,7 +606,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261218223000 +0200" stop="20261218233000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Hokej na ledu (M): Jesenice - Merano, Alpska liga 2026/2027</title>
+    <title lang="sl">22:30 Hokej na ledu (M): Jesenice - Merano, Alpska liga 2026/2027</title>
     <category lang="sl">Šport • Hokej</category>
   </programme>
   <programme start="20261218233000 +0200" stop="20261219003000 +0200" channel="sporttv1.delo.si">
