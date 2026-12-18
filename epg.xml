@@ -18,7 +18,7 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261218053000 +0200" stop="20261218073000 +0200" channel="sk1.delo.si">
-    <title lang="sl">05:30 Nogomet (M): Benfica - Tondela, Portugalski pokal 2026/27, Taca de Portugal - Round: 5</title>
+    <title lang="sl">Nogomet (M): Benfica - Tondela, Portugalski pokal 2026/27, Taca de Portugal - Round: 5</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261218073000 +0200" stop="20261218080000 +0200" channel="sk1.delo.si">
@@ -38,8 +38,8 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261218121500 +0200" stop="20261218141500 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet (M): Ajax - Getafe, Konferenčna liga 2026/27</title>
-    <category lang="sl">Šport • Nogomet</category>
+    <title lang="sl">12:15 Nogomet (M): Ajax - Getafe, Konferenčna liga 2026/27</title>
+    <category lang="sl">Šport • Nogomet Od leta 2021 nogometni navdušenci uživajo v Konferenčni ligi, katero organizira UEFA. Zmagovalec lige se v naslednji sezoni uvrsti v Evropsko ligo.</category>
   </programme>
   <programme start="20261218141500 +0200" stop="20261218144500 +0200" channel="sk1.delo.si">
     <title lang="sl">TV prodaja</title>
@@ -366,7 +366,7 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261222180000 +0200" stop="20261222191500 +0200" channel="sk1.delo.si">
-    <title lang="sl">Vaterpolo: Prijateljska tekma: Hrvaška - Madžarska</title>
+    <title lang="sl">Water polo (M): Hrvaška - Madžarska, Prijateljska tekma 2026, Kolo</title>
     <category lang="sl">Šport • Vaterpolo</category>
   </programme>
   <programme start="20261222191500 +0200" stop="20261222194500 +0200" channel="sk1.delo.si">
@@ -422,7 +422,7 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261223110000 +0200" stop="20261223130000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet: Turški pokal: 5. krog: Bandirmaspor - Genclerbirligi</title>
+    <title lang="sl">Nogomet (M): Bandırmaspor - Gençlerbirl., Turški pokal 2026/27</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261223130000 +0200" stop="20261223131500 +0200" channel="sk1.delo.si">
@@ -434,7 +434,7 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261223140000 +0200" stop="20261223160000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet: Turški pokal: 5. krog: Erzurumspor - Antalyaspor</title>
+    <title lang="sl">Nogomet (M): BB Erzurumspor - Antalyaspor, Turški pokal 2026/27</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261223160000 +0200" stop="20261223161500 +0200" channel="sk1.delo.si">
@@ -506,7 +506,7 @@
     <category lang="sl">Propagandni program • TV prodaja</category>
   </programme>
   <programme start="20261224110000 +0200" stop="20261224130000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet: Turški pokal: 5. krog: Gaziantep - Balikesirspor</title>
+    <title lang="sl">Nogomet (M): Gaziantep - Balıkesir, Turški pokal 2026/27</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261224130000 +0200" stop="20261224131500 +0200" channel="sk1.delo.si">
@@ -518,7 +518,7 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261224150000 +0200" stop="20261224170000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet: Turški pokal: 5. krog: Göztepe - Corum</title>
+    <title lang="sl">Nogomet (M): Goztepe - Arca Corum, Turški pokal 2026/27</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261224170000 +0200" stop="20261224183000 +0200" channel="sk1.delo.si">
@@ -526,7 +526,7 @@
     <category lang="sl">Šport • Rokomet</category>
   </programme>
   <programme start="20261224183000 +0200" stop="20261224203000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet: Turški pokal: 5. krog: Besiktas - Eskisehirspor</title>
+    <title lang="sl">Nogomet (M): Besiktas - Eskişehir, Turški pokal 2026/27</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261224203000 +0200" stop="20261224211500 +0200" channel="sk1.delo.si">
@@ -562,7 +562,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261218050000 +0200" stop="20261218070000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">05:00 Košarka (M): Rostock - Le Mans , Eurocup 2026/2027, Skupina A</title>
+    <title lang="sl">Košarka (M): Rostock - Le Mans , Eurocup 2026/2027, Skupina A</title>
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261218070000 +0200" stop="20261218090000 +0200" channel="sporttv1.delo.si">
@@ -578,7 +578,7 @@
     <category lang="sl">Šport • Hokej</category>
   </programme>
   <programme start="20261218123000 +0200" stop="20261218133000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet: Bundesliga: Vrhunci 13. kola</title>
+    <title lang="sl">12:30 Nogomet: Bundesliga: Vrhunci 13. kola</title>
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261218133000 +0200" stop="20261218153000 +0200" channel="sporttv1.delo.si">
