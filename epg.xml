@@ -58,8 +58,8 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261219161500 +0200" stop="20261219181500 +0200" channel="sk1.delo.si">
-    <title lang="sl">16:15 Nogomet (M): Valencia - Espanyol, Španska liga 2026/27</title>
-    <category lang="sl">Šport • Nogomet Najbolj spektakularno prvenstvo na svetu ponuja obračun, ki ga ne smete zamuditi.</category>
+    <title lang="sl">Nogomet (M): Valencia - Espanyol, Španska liga 2026/27</title>
+    <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261219181500 +0200" stop="20261219183000 +0200" channel="sk1.delo.si">
     <title lang="sl">SK Momenti</title>
@@ -74,8 +74,8 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261219210000 +0200" stop="20261219224500 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet (M): Barcelona - R. Sociedad, Španska liga 2026/27</title>
-    <category lang="sl">Šport • Nogomet</category>
+    <title lang="sl">21:00 Nogomet (M): Barcelona - R. Sociedad, Španska liga 2026/27</title>
+    <category lang="sl">Šport • Nogomet Najbolj spektakularno prvenstvo na svetu ponuja obračun, ki ga ne smete zamuditi.</category>
   </programme>
   <programme start="20261219224500 +0200" stop="20261219230000 +0200" channel="sk1.delo.si">
     <title lang="sl">Nogomet (M): Kasimpasa - Fenerbahče, Turška liga 2026/27</title>
@@ -586,7 +586,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261219173000 +0200" stop="20261219182500 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">17:30 Avtomobilizem: FIA Nagrada: Vrhunci</title>
+    <title lang="sl">Avtomobilizem: FIA Nagrada: Vrhunci</title>
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261219182500 +0200" stop="20261219203000 +0200" channel="sporttv1.delo.si">
@@ -598,7 +598,7 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261219205500 +0200" stop="20261219223000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet (M): Coupe de France - Round: 1/32, Coupe de France</title>
+    <title lang="sl">20:55 Nogomet (M): Coupe de France - Round: 1/32, Coupe de France</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261219223000 +0200" stop="20261219230000 +0200" channel="sporttv1.delo.si">
