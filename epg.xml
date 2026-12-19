@@ -38,8 +38,8 @@
     <category lang="sl">Propagandni program • TV prodaja</category>
   </programme>
   <programme start="20261219110000 +0200" stop="20261219130000 +0200" channel="sk1.delo.si">
-    <title lang="sl">11:00 Košarka (M): Korfez - Bursaspor, Turška liga 2026/27</title>
-    <category lang="sl">Šport • Košarka Vabljeni k ogledu Turške košarkarske lige, ene izmed najmočnejših v Evropi. Tekmovanje poteka pod okriljem Turške košarkarske zveze.</category>
+    <title lang="sl">Košarka (M): Korfez - Bursaspor, Turška liga 2026/27</title>
+    <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261219130000 +0200" stop="20261219131500 +0200" channel="sk1.delo.si">
     <title lang="sl">TV prodaja</title>
@@ -58,8 +58,8 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261219161500 +0200" stop="20261219181500 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet (M): Valencia - Espanyol, Španska liga 2026/27</title>
-    <category lang="sl">Šport • Nogomet</category>
+    <title lang="sl">16:15 Nogomet (M): Valencia - Espanyol, Španska liga 2026/27</title>
+    <category lang="sl">Šport • Nogomet Najbolj spektakularno prvenstvo na svetu ponuja obračun, ki ga ne smete zamuditi.</category>
   </programme>
   <programme start="20261219181500 +0200" stop="20261219183000 +0200" channel="sk1.delo.si">
     <title lang="sl">SK Momenti</title>
@@ -570,7 +570,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261219110000 +0200" stop="20261219125500 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">11:00 Nogomet (M): B. München - Werder B., Bundesliga 2026/2027</title>
+    <title lang="sl">Nogomet (M): B. München - Werder B., Bundesliga 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261219125500 +0200" stop="20261219150000 +0200" channel="sporttv1.delo.si">
@@ -586,7 +586,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261219173000 +0200" stop="20261219182500 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Avtomobilizem: FIA Nagrada: Vrhunci</title>
+    <title lang="sl">17:30 Avtomobilizem: FIA Nagrada: Vrhunci</title>
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261219182500 +0200" stop="20261219203000 +0200" channel="sporttv1.delo.si">
