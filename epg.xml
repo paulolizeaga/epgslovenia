@@ -66,7 +66,7 @@
     <category lang="sl">Propagandni program • TV prodaja</category>
   </programme>
   <programme start="20261220173000 +0200" stop="20261220180000 +0200" channel="sk1.delo.si">
-    <title lang="sl">17:30 Rokomet: 1. SRL (m): Studio pred tekmo Gorenje (V) - Celje P.L.</title>
+    <title lang="sl">Rokomet: 1. SRL (m): Studio pred tekmo Gorenje (V) - Celje P.L.</title>
     <category lang="sl">Šport • Rokomet</category>
   </programme>
   <programme start="20261220180000 +0200" stop="20261220194500 +0200" channel="sk1.delo.si">
@@ -82,8 +82,8 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261220210000 +0200" stop="20261220230000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet (M): Deportivo - R. Madrid, Španska liga 2026/27</title>
-    <category lang="sl">Šport • Nogomet</category>
+    <title lang="sl">21:00 Nogomet (M): Deportivo - R. Madrid, Španska liga 2026/27</title>
+    <category lang="sl">Šport • Nogomet Najbolj spektakularno prvenstvo na svetu ponuja obračun, ki ga ne smete zamuditi.</category>
   </programme>
   <programme start="20261220230000 +0200" stop="20261220234500 +0200" channel="sk1.delo.si">
     <title lang="sl">Evropska liga in Konferenčna liga</title>
@@ -574,7 +574,7 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261220175500 +0200" stop="20261220203000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">17:55 Hokej na ledu (M): Bolzano - Olimpija, ICE Hockey League 2026/2027</title>
+    <title lang="sl">Hokej na ledu (M): Bolzano - Olimpija, ICE Hockey League 2026/2027</title>
     <category lang="sl">Šport • Hokej</category>
   </programme>
   <programme start="20261220203000 +0200" stop="20261220205500 +0200" channel="sporttv1.delo.si">
@@ -582,7 +582,7 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261220205500 +0200" stop="20261220230000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet (M): Coupe de France - Round: 1/32, Coupe de France</title>
+    <title lang="sl">20:55 Nogomet (M): Coupe de France - Round: 1/32, Coupe de France</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261220230000 +0200" stop="20261221010000 +0200" channel="sporttv1.delo.si">
