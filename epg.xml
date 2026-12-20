@@ -18,8 +18,8 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261220030000 +0200" stop="20261220053000 +0200" channel="sk1.delo.si">
-    <title lang="sl">03:00 Košarka (M): D. Nuggets - Lakers, NBA 2026/27</title>
-    <category lang="sl">Šport • Košarka NBA je najpomembnejša liga profesionalne košarke v ZDA in znana kot najmočnejša košarkarska liga na svetu.</category>
+    <title lang="sl">Košarka (M): D. Nuggets - Lakers, NBA 2026/27</title>
+    <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261220053000 +0200" stop="20261220071500 +0200" channel="sk1.delo.si">
     <title lang="sl">Odbojka (M): GKS Katowice - Zaksa, Poljska liga 2026/27, PlusLiga</title>
@@ -46,7 +46,7 @@
     <category lang="sl">Šport • Odbojka</category>
   </programme>
   <programme start="20261220120000 +0200" stop="20261220140000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Košarka (M): AEK - Olympiacos, Grška A1 liga 2026/27, Redovna sezona</title>
+    <title lang="sl">12:00 Košarka (M): AEK - Olympiacos, Grška A1 liga 2026/27, Redovna sezona</title>
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261220140000 +0200" stop="20261220143000 +0200" channel="sk1.delo.si">
@@ -54,7 +54,7 @@
     <category lang="sl">Propagandni program • TV prodaja</category>
   </programme>
   <programme start="20261220143000 +0200" stop="20261220163000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Odbojka: Svetovno klubsko prvenstvo (M): Za 3. mesto</title>
+    <title lang="sl">Odbojka: Svetovno klubsko prvenstvo (M): Za 3. mesto: Ahly Cairo - Foolad Sirjan</title>
     <category lang="sl">Šport • Odbojka</category>
   </programme>
   <programme start="20261220163000 +0200" stop="20261220164500 +0200" channel="sk1.delo.si">
@@ -98,7 +98,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261221020000 +0200" stop="20261221040000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Odbojka: Svetovno klubsko prvenstvo (M): Finale: TBA</title>
+    <title lang="sl">Odbojka: Svetovno klubsko prvenstvo (M): Finale: Zawiercie - Perugia</title>
     <category lang="sl">Šport • Odbojka</category>
   </programme>
   <programme start="20261221040000 +0200" stop="20261221053000 +0200" channel="sk1.delo.si">
@@ -542,7 +542,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261220050000 +0200" stop="20261220070000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">05:00 Nogomet (M): Elversberg - HSV, Bundesliga 2026/2027</title>
+    <title lang="sl">Nogomet (M): Elversberg - HSV, Bundesliga 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261220070000 +0200" stop="20261220090000 +0200" channel="sporttv1.delo.si">
@@ -558,7 +558,7 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261220113000 +0200" stop="20261220132500 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet (M): Leipzig - B Dortmund, Bundesliga 2026/2027</title>
+    <title lang="sl">11:30 Nogomet (M): Leipzig - B Dortmund, Bundesliga 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261220132500 +0200" stop="20261220152500 +0200" channel="sporttv1.delo.si">
