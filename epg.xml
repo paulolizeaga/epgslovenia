@@ -22,8 +22,8 @@
     <category lang="sl">Šport • Rokomet</category>
   </programme>
   <programme start="20261221053000 +0200" stop="20261221073000 +0200" channel="sk1.delo.si">
-    <title lang="sl">05:30 Nogomet (M): Rayo V. - Malaga, Španska liga 2026/27</title>
-    <category lang="sl">Šport • Nogomet Najbolj spektakularno prvenstvo na svetu ponuja obračun, ki ga ne smete zamuditi.</category>
+    <title lang="sl">Nogomet (M): Rayo V. - Malaga, Španska liga 2026/27</title>
+    <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261221073000 +0200" stop="20261221083000 +0200" channel="sk1.delo.si">
     <title lang="sl">ATP: Pregled sezone 2026</title>
@@ -54,8 +54,8 @@
     <category lang="sl">Propagandni program • TV prodaja</category>
   </programme>
   <programme start="20261221140000 +0200" stop="20261221154500 +0200" channel="sk1.delo.si">
-    <title lang="sl">Košarka (M): Raptors - Rockets, NBA 2026/27</title>
-    <category lang="sl">Šport • Košarka</category>
+    <title lang="sl">14:00 Košarka (M): Raptors - Rockets, NBA 2026/27</title>
+    <category lang="sl">Šport • Košarka NBA je najpomembnejša liga profesionalne košarke v ZDA in znana kot najmočnejša košarkarska liga na svetu.</category>
   </programme>
   <programme start="20261221154500 +0200" stop="20261221174500 +0200" channel="sk1.delo.si">
     <title lang="sl">Nogomet (M): Al Riyadh - Al Hilal, Savdska Pro liga 2026/27</title>
@@ -302,7 +302,7 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261224214500 +0200" stop="20261224233000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet: Savdski superpokal: Finale: TBA</title>
+    <title lang="sl">Nogomet (M): Al Ahli - Al Nassr, Superpokal 2026, Finale</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261224233000 +0200" stop="20261224234500 +0200" channel="sk1.delo.si">
@@ -394,7 +394,7 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261226070000 +0200" stop="20261226090000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet: Savdski superpokal: Finale: TBA</title>
+    <title lang="sl">Nogomet (M): Al Ahli - Al Nassr, Superpokal 2026, Finale</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261226090000 +0200" stop="20261226091500 +0200" channel="sk1.delo.si">
@@ -522,7 +522,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261221050000 +0200" stop="20261221070000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">05:00 Nogomet (M): Freiburg - Stuttgart, Bundesliga 2026/2027</title>
+    <title lang="sl">Nogomet (M): Freiburg - Stuttgart, Bundesliga 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261221070000 +0200" stop="20261221090000 +0200" channel="sporttv1.delo.si">
@@ -534,7 +534,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261221110000 +0200" stop="20261221130000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet (M): Coupe de France - Round: 1/32, Coupe de France</title>
+    <title lang="sl">Nogomet (M): St Pierre M. - PSG, Coupe de France 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261221130000 +0200" stop="20261221150000 +0200" channel="sporttv1.delo.si">
@@ -542,7 +542,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261221150000 +0200" stop="20261221164500 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet (M): Leipzig - B Dortmund, Bundesliga 2026/2027</title>
+    <title lang="sl">15:00 Nogomet (M): Leipzig - B Dortmund, Bundesliga 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261221164500 +0200" stop="20261221184500 +0200" channel="sporttv1.delo.si">
@@ -590,7 +590,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261222090000 +0200" stop="20261222110000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet (M): Coupe de France - Round: 1/32, Coupe de France</title>
+    <title lang="sl">Nogomet (M): St Pierre M. - PSG, Coupe de France 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261222110000 +0200" stop="20261222130000 +0200" channel="sporttv1.delo.si">
