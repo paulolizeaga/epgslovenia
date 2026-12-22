@@ -10,8 +10,8 @@
     <icon src="https://upload.wikimedia.org/wikipedia/en/1/1b/%C5%A0port_TV_%28Slovenia%29.png?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=original" />
   </channel>
   <programme start="20261222010000 +0200" stop="20261222033000 +0200" channel="sk1.delo.si">
-    <title lang="sl">01:00 Košarka (M): Cavaliers - NY Knicks, NBA 2026/27</title>
-    <category lang="sl">Šport • Košarka NBA je najpomembnejša liga profesionalne košarke v ZDA in znana kot najmočnejša košarkarska liga na svetu.</category>
+    <title lang="sl">Košarka (M): Cavaliers - NY Knicks, NBA 2026/27</title>
+    <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261222033000 +0200" stop="20261222040000 +0200" channel="sk1.delo.si">
     <title lang="sl">Peta četrtina 2026/2027</title>
@@ -42,7 +42,7 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261222143000 +0200" stop="20261222163000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet (M): Kasimpasa - Malatya Yeşilyurt Belediyespor, Turški pokal 2026/2027</title>
+    <title lang="sl">14:30 Nogomet (M): Kasimpasa - Malatya Yeşilyurt Belediyespor, Turški pokal 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261222163000 +0200" stop="20261222170000 +0200" channel="sk1.delo.si">
@@ -510,7 +510,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261222010000 +0200" stop="20261222030000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">01:00 Nogomet (M): PSV - Zwolle, Nizozemska liga 2026/2027</title>
+    <title lang="sl">Nogomet (M): PSV - Zwolle, Nizozemska liga 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261222030000 +0200" stop="20261222050000 +0200" channel="sporttv1.delo.si">
@@ -534,7 +534,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261222130000 +0200" stop="20261222150000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Hokej na ledu (M): Bolzano - Olimpija, ICE Hockey League 2026/2027</title>
+    <title lang="sl">13:00 Hokej na ledu (M): Bolzano - Olimpija, ICE Hockey League 2026/2027</title>
     <category lang="sl">Šport • Hokej</category>
   </programme>
   <programme start="20261222150000 +0200" stop="20261222165500 +0200" channel="sporttv1.delo.si">
