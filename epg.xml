@@ -18,7 +18,7 @@
     <category lang="sl">Šport • Rokomet</category>
   </programme>
   <programme start="20261225044500 +0200" stop="20261225064500 +0200" channel="sk1.delo.si">
-    <title lang="sl">04:45 Nogomet (M): Trabzonspor - Akçaabat Sebatspor, Turški pokal 2026/27</title>
+    <title lang="sl">Nogomet (M): Trabzonspor - Akçaabat Sebatspor, Turški pokal 2026/27</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261225064500 +0200" stop="20261225073000 +0200" channel="sk1.delo.si">
@@ -42,7 +42,7 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261225123000 +0200" stop="20261225143000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet (M): Olympiacos - AEK, Grška liga 2026/27</title>
+    <title lang="sl">12:30 Nogomet (M): Olympiacos - AEK, Grška liga 2026/27</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261225143000 +0200" stop="20261225150000 +0200" channel="sk1.delo.si">
@@ -522,7 +522,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261225050000 +0200" stop="20261225070000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">05:00 Nogomet (M): Union Berlin - Hoffenheim, Bundesliga 2026/2027</title>
+    <title lang="sl">Nogomet (M): Union Berlin - Hoffenheim, Bundesliga 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261225070000 +0200" stop="20261225090000 +0200" channel="sporttv1.delo.si">
@@ -542,7 +542,7 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261225130000 +0200" stop="20261225150000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet (M): Freiburg - Stuttgart, Bundesliga 2026/2027</title>
+    <title lang="sl">13:00 Nogomet (M): Freiburg - Stuttgart, Bundesliga 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261225150000 +0200" stop="20261225170000 +0200" channel="sporttv1.delo.si">
@@ -713,13 +713,13 @@
     <title lang="sl">Nogomet (M): Kilmarnock - Rangers FC, Škotska liga 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
-  <programme start="20261228154500 +0200" stop="20261228161500 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Avtomobilizem: FIA Awards 2026</title>
-    <category lang="sl">Razvedrilni program • Zabavna oddaja</category>
-  </programme>
-  <programme start="20261228161500 +0200" stop="20261228181500 +0200" channel="sporttv1.delo.si">
+  <programme start="20261228154500 +0200" stop="20261228174500 +0200" channel="sporttv1.delo.si">
     <title lang="sl">Hokej na ledu (M): Olimpija - Salzburg, ICE Hockey League 2026/2027</title>
     <category lang="sl">Šport • Hokej</category>
+  </programme>
+  <programme start="20261228174500 +0200" stop="20261228181500 +0200" channel="sporttv1.delo.si">
+    <title lang="sl">Para</title>
+    <category lang="sl">šport: Tempo Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261228181500 +0200" stop="20261228182500 +0200" channel="sporttv1.delo.si">
     <title lang="sl">Nogomet: Škotska liga: Vrhunci 20. kola</title>
