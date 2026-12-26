@@ -18,8 +18,8 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261226043000 +0200" stop="20261226070000 +0200" channel="sk1.delo.si">
-    <title lang="sl">04:30 Košarka (M): Warriors - D. Nuggets, NBA 2026/27</title>
-    <category lang="sl">Šport • Košarka NBA je najpomembnejša liga profesionalne košarke v ZDA in znana kot najmočnejša košarkarska liga na svetu.</category>
+    <title lang="sl">Košarka (M): Warriors - D. Nuggets, NBA 2026/27</title>
+    <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261226070000 +0200" stop="20261226090000 +0200" channel="sk1.delo.si">
     <title lang="sl">Nogomet (M): Al Ahli - Al Nassr, Superpokal 2026, Finale</title>
@@ -42,8 +42,8 @@
     <category lang="sl">Propagandni program • TV prodaja</category>
   </programme>
   <programme start="20261226133000 +0200" stop="20261226153000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Košarka (M): Galatasaray - Turk Telekom, Turška liga 2026/27</title>
-    <category lang="sl">Šport • Košarka</category>
+    <title lang="sl">13:30 Košarka (M): Galatasaray - Turk Telekom, Turška liga 2026/27</title>
+    <category lang="sl">Šport • Košarka Vabljeni k ogledu Turške košarkarske lige, ene izmed najmočnejših v Evropi. Tekmovanje poteka pod okriljem Turške košarkarske zveze.</category>
   </programme>
   <programme start="20261226153000 +0200" stop="20261226171500 +0200" channel="sk1.delo.si">
     <title lang="sl">Košarka (M): Lakers - Philadelphia, NBA 2026/27</title>
@@ -534,7 +534,7 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261226050000 +0200" stop="20261226070000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">05:00 Košarka (M): Tofaš - Napoli, Eurocup 2026/2027, Skupina C</title>
+    <title lang="sl">Košarka (M): Tofaš - Napoli, Eurocup 2026/2027, Skupina C</title>
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261226070000 +0200" stop="20261226090000 +0200" channel="sporttv1.delo.si">
@@ -550,7 +550,7 @@
     <category lang="sl">Šport • Hokej</category>
   </programme>
   <programme start="20261226130000 +0200" stop="20261226144500 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Košarka (M): Le Mans - Cedevita, Eurocup 2026/2027, Skupina A</title>
+    <title lang="sl">13:00 Košarka (M): Le Mans - Cedevita, Eurocup 2026/2027, Skupina A</title>
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261226144500 +0200" stop="20261226151000 +0200" channel="sporttv1.delo.si">
