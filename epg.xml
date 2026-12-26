@@ -42,8 +42,8 @@
     <category lang="sl">Propagandni program • TV prodaja</category>
   </programme>
   <programme start="20261226133000 +0200" stop="20261226153000 +0200" channel="sk1.delo.si">
-    <title lang="sl">13:30 Košarka (M): Galatasaray - Turk Telekom, Turška liga 2026/27</title>
-    <category lang="sl">Šport • Košarka Vabljeni k ogledu Turške košarkarske lige, ene izmed najmočnejših v Evropi. Tekmovanje poteka pod okriljem Turške košarkarske zveze.</category>
+    <title lang="sl">Košarka (M): Galatasaray - Turk Telekom, Turška liga 2026/27</title>
+    <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261226153000 +0200" stop="20261226171500 +0200" channel="sk1.delo.si">
     <title lang="sl">Košarka (M): Lakers - Philadelphia, NBA 2026/27</title>
@@ -70,8 +70,8 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261226213000 +0200" stop="20261226230000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Košarka (M): Hawks - Hornets, NBA 2026/27</title>
-    <category lang="sl">Šport • Košarka</category>
+    <title lang="sl">21:30 Košarka (M): Hawks - Hornets, NBA 2026/27</title>
+    <category lang="sl">Šport • Košarka NBA je najpomembnejša liga profesionalne košarke v ZDA in znana kot najmočnejša košarkarska liga na svetu.</category>
   </programme>
   <programme start="20261226230000 +0200" stop="20261227000000 +0200" channel="sk1.delo.si">
     <title lang="sl">Košarka (M): Lakers - Philadelphia, NBA 2026/27</title>
@@ -550,7 +550,7 @@
     <category lang="sl">Šport • Hokej</category>
   </programme>
   <programme start="20261226130000 +0200" stop="20261226144500 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">13:00 Košarka (M): Le Mans - Cedevita, Eurocup 2026/2027, Skupina A</title>
+    <title lang="sl">Košarka (M): Le Mans - Cedevita, Eurocup 2026/2027, Skupina A</title>
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261226144500 +0200" stop="20261226151000 +0200" channel="sporttv1.delo.si">
@@ -570,7 +570,7 @@
     <category lang="sl">Razvedrilni program • Zabavna oddaja</category>
   </programme>
   <programme start="20261226210000 +0200" stop="20261226230000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet (M): Kilmarnock - Rangers FC, Škotska liga 2026/2027</title>
+    <title lang="sl">21:00 Nogomet (M): Kilmarnock - Rangers FC, Škotska liga 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261226230000 +0200" stop="20261226231500 +0200" channel="sporttv1.delo.si">
