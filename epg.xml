@@ -22,7 +22,7 @@
     <category lang="sl">Šport • Odbojka</category>
   </programme>
   <programme start="20261227051500 +0200" stop="20261227061500 +0200" channel="sk1.delo.si">
-    <title lang="sl">05:15 Water polo (M): Hrvaška - Madžarska, Prijateljska tekma 2026, Kolo</title>
+    <title lang="sl">Water polo (M): Hrvaška - Madžarska, Prijateljska tekma 2026, Kolo</title>
     <category lang="sl">Šport • Vaterpolo</category>
   </programme>
   <programme start="20261227061500 +0200" stop="20261227080000 +0200" channel="sk1.delo.si">
@@ -42,7 +42,7 @@
     <category lang="sl">Propagandni program • TV prodaja</category>
   </programme>
   <programme start="20261227120000 +0200" stop="20261227140000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Košarka (M): Baskonia - Breogan, Španska liga 2026/27</title>
+    <title lang="sl">12:00 Košarka (M): Baskonia - Breogan, Španska liga 2026/27</title>
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261227140000 +0200" stop="20261227154500 +0200" channel="sk1.delo.si">
@@ -546,7 +546,7 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261227050000 +0200" stop="20261227070000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">05:00 Nogomet (M): Elversberg - HSV, Bundesliga 2026/2027</title>
+    <title lang="sl">Nogomet (M): Elversberg - HSV, Bundesliga 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261227070000 +0200" stop="20261227090000 +0200" channel="sporttv1.delo.si">
@@ -562,7 +562,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261227125500 +0200" stop="20261227150000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet (M): Hearts - Hibernian, Škotska liga 2026/2027</title>
+    <title lang="sl">12:55 Nogomet (M): Hearts - Hibernian, Škotska liga 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261227150000 +0200" stop="20261227170000 +0200" channel="sporttv1.delo.si">
