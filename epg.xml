@@ -42,7 +42,7 @@
     <category lang="sl">Propagandni program • TV prodaja</category>
   </programme>
   <programme start="20261227120000 +0200" stop="20261227140000 +0200" channel="sk1.delo.si">
-    <title lang="sl">12:00 Košarka (M): Baskonia - Breogan, Španska liga 2026/27</title>
+    <title lang="sl">Košarka (M): Baskonia - Breogan, Španska liga 2026/27</title>
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261227140000 +0200" stop="20261227154500 +0200" channel="sk1.delo.si">
@@ -562,7 +562,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261227125500 +0200" stop="20261227150000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">12:55 Nogomet (M): Hearts - Hibernian, Škotska liga 2026/2027</title>
+    <title lang="sl">Nogomet (M): Hearts - Hibernian, Škotska liga 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261227150000 +0200" stop="20261227170000 +0200" channel="sporttv1.delo.si">
@@ -578,7 +578,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261227210000 +0200" stop="20261227230000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Hokej na ledu (M): Olimpija - Salzburg, ICE Hockey League 2026/2027</title>
+    <title lang="sl">21:00 Hokej na ledu (M): Olimpija - Salzburg, ICE Hockey League 2026/2027</title>
     <category lang="sl">Šport • Hokej</category>
   </programme>
   <programme start="20261227230000 +0200" stop="20261228010000 +0200" channel="sporttv1.delo.si">
