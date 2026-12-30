@@ -10,7 +10,7 @@
     <icon src="https://upload.wikimedia.org/wikipedia/en/1/1b/%C5%A0port_TV_%28Slovenia%29.png?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=original" />
   </channel>
   <programme start="20261230000000 +0200" stop="20261230010000 +0200" channel="sk1.delo.si">
-    <title lang="sl">00:00 Nogomet: La Liga FC Futures (Gran Canaria): Finale: TBA</title>
+    <title lang="sl">Nogomet: La Liga FC Futures (Gran Canaria): Finale: TBA</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261230010000 +0200" stop="20261230033000 +0200" channel="sk1.delo.si">
@@ -22,8 +22,8 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261230043000 +0200" stop="20261230070000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Košarka (M): Lakers - Rockets, NBA 2026/27</title>
-    <category lang="sl">Šport • Košarka</category>
+    <title lang="sl">04:30 Košarka (M): Lakers - Rockets, NBA 2026/27</title>
+    <category lang="sl">Šport • Košarka NBA je najpomembnejša liga profesionalne košarke v ZDA in znana kot najmočnejša košarkarska liga na svetu.</category>
   </programme>
   <programme start="20261230070000 +0200" stop="20261230073000 +0200" channel="sk1.delo.si">
     <title lang="sl">Svet ekstremnih športov</title>
@@ -526,7 +526,7 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261230050000 +0200" stop="20261230070000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Hokej na ledu (M): Jesenice - Sisak, Alpska liga 2026/2027</title>
+    <title lang="sl">05:00 Hokej na ledu (M): Jesenice - Sisak, Alpska liga 2026/2027</title>
     <category lang="sl">Šport • Hokej</category>
   </programme>
   <programme start="20261230070000 +0200" stop="20261230090000 +0200" channel="sporttv1.delo.si">
@@ -578,7 +578,7 @@
     <category lang="sl">Šport • Hokej</category>
   </programme>
   <programme start="20261230230000 +0200" stop="20261231004500 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">23:00 Košarka (M): PAOK - Bahcesehir, Eurocup 2026/2027, Skupina D</title>
+    <title lang="sl">Košarka (M): PAOK - Bahcesehir, Eurocup 2026/2027, Skupina D</title>
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261231004500 +0200" stop="20261231010000 +0200" channel="sporttv1.delo.si">
