@@ -22,8 +22,8 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261230043000 +0200" stop="20261230070000 +0200" channel="sk1.delo.si">
-    <title lang="sl">04:30 Košarka (M): Lakers - Rockets, NBA 2026/27</title>
-    <category lang="sl">Šport • Košarka NBA je najpomembnejša liga profesionalne košarke v ZDA in znana kot najmočnejša košarkarska liga na svetu.</category>
+    <title lang="sl">Košarka (M): Lakers - Rockets, NBA 2026/27</title>
+    <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261230070000 +0200" stop="20261230073000 +0200" channel="sk1.delo.si">
     <title lang="sl">Svet ekstremnih športov</title>
@@ -50,7 +50,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261230141500 +0200" stop="20261230160000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Košarka (M): Baskonia - Valencia, Evroliga 2026/27</title>
+    <title lang="sl">14:15 Košarka (M): Baskonia - Valencia, Evroliga 2026/27</title>
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261230160000 +0200" stop="20261230174500 +0200" channel="sk1.delo.si">
@@ -526,7 +526,7 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20261230050000 +0200" stop="20261230070000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">05:00 Hokej na ledu (M): Jesenice - Sisak, Alpska liga 2026/2027</title>
+    <title lang="sl">Hokej na ledu (M): Jesenice - Sisak, Alpska liga 2026/2027</title>
     <category lang="sl">Šport • Hokej</category>
   </programme>
   <programme start="20261230070000 +0200" stop="20261230090000 +0200" channel="sporttv1.delo.si">
@@ -542,7 +542,7 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261230130000 +0200" stop="20261230150000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Hokej na ledu (M): Graz - Olimpija, ICE Hockey League 2026/2027</title>
+    <title lang="sl">13:00 Hokej na ledu (M): Graz - Olimpija, ICE Hockey League 2026/2027</title>
     <category lang="sl">Šport • Hokej</category>
   </programme>
   <programme start="20261230150000 +0200" stop="20261230170000 +0200" channel="sporttv1.delo.si">
