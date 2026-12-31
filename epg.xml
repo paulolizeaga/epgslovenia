@@ -22,7 +22,7 @@
     <category lang="sl">Šport • Odbojka</category>
   </programme>
   <programme start="20261231063000 +0200" stop="20261231073000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Od vratnice do vitice Dokumentarni program • Reportaža</title>
+    <title lang="sl">06:30 Od vratnice do vitice Dokumentarni program • Reportaža</title>
   </programme>
   <programme start="20261231073000 +0200" stop="20261231074500 +0200" channel="sk1.delo.si">
     <title lang="sl">TV prodaja</title>
@@ -80,7 +80,7 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261231233000 +0200" stop="20270101000000 +0200" channel="sk1.delo.si">
-    <title lang="sl">23:30 Košarka (M): Bologna - O. Milano, Evroliga 2026/27</title>
+    <title lang="sl">Košarka (M): Bologna - O. Milano, Evroliga 2026/27</title>
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20270101000000 +0200" stop="20270101003000 +0200" channel="sk1.delo.si">
@@ -519,7 +519,7 @@
     <category lang="sl">Šport • Hokej</category>
   </programme>
   <programme start="20261231050000 +0200" stop="20261231070000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet (M): Hearts - Hibernian, Škotska liga 2026/2027</title>
+    <title lang="sl">05:00 Nogomet (M): Hearts - Hibernian, Škotska liga 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20261231070000 +0200" stop="20261231090000 +0200" channel="sporttv1.delo.si">
@@ -559,7 +559,7 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20261231224500 +0200" stop="20261231230000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">22:45 Hokej na ledu (M): Olimpija - Fehervar, ICE Hockey League 2026/2027</title>
+    <title lang="sl">Hokej na ledu (M): Olimpija - Fehervar, ICE Hockey League 2026/2027</title>
     <category lang="sl">Šport • Hokej</category>
   </programme>
   <programme start="20261231230000 +0200" stop="20270101010000 +0200" channel="sporttv1.delo.si">
