@@ -30,7 +30,7 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20270101060000 +0200" stop="20270101074500 +0200" channel="sk1.delo.si">
-    <title lang="sl">06:00 Košarka (M): Efes - Barcelona, Evroliga 2026/27</title>
+    <title lang="sl">Košarka (M): Efes - Barcelona, Evroliga 2026/27</title>
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20270101074500 +0200" stop="20270101081500 +0200" channel="sk1.delo.si">
@@ -62,7 +62,7 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20270101150000 +0200" stop="20270101170000 +0200" channel="sk1.delo.si">
-    <title lang="sl">Nogomet (M): Neom - Al Ahli, Savdska Pro liga 2026/27</title>
+    <title lang="sl">15:00 Nogomet (M): Neom - Al Ahli, Savdska Pro liga 2026/27</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20270101170000 +0200" stop="20270101173000 +0200" channel="sk1.delo.si">
@@ -528,7 +528,7 @@
     <category lang="sl">Šport • Hokej</category>
   </programme>
   <programme start="20270101050000 +0200" stop="20270101070000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">05:00 Košarka (M): Venezia - Tenerife, Eurocup 2026/2027, Skupina B</title>
+    <title lang="sl">Košarka (M): Venezia - Tenerife, Eurocup 2026/2027, Skupina B</title>
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20270101070000 +0200" stop="20270101080000 +0200" channel="sporttv1.delo.si">
@@ -552,7 +552,7 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20270101150000 +0200" stop="20270101170000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Hokej na ledu (M): Olimpija - Fehervar, ICE Hockey League 2026/2027</title>
+    <title lang="sl">15:00 Hokej na ledu (M): Olimpija - Fehervar, ICE Hockey League 2026/2027</title>
     <category lang="sl">Šport • Hokej</category>
   </programme>
   <programme start="20270101170000 +0200" stop="20270101190000 +0200" channel="sporttv1.delo.si">
