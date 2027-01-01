@@ -10,8 +10,8 @@
     <icon src="https://upload.wikimedia.org/wikipedia/en/1/1b/%C5%A0port_TV_%28Slovenia%29.png?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=original" />
   </channel>
   <programme start="20270101000000 +0200" stop="20270101003000 +0200" channel="sk1.delo.si">
-    <title lang="sl">00:00 Svet ekstremnih športov</title>
-    <category lang="sl">Šport • Informativna oddaja Oddaja World of Freesports nam ponuja impresiven pogled na svet ekstremnega športa, ki je pogosto neupravičeno zapostavljen.</category>
+    <title lang="sl">Svet ekstremnih športov</title>
+    <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20270101003000 +0200" stop="20270101021500 +0200" channel="sk1.delo.si">
     <title lang="sl">Košarka (M): Breogan - Coruna, Španska liga 2026/27</title>
@@ -30,7 +30,7 @@
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20270101060000 +0200" stop="20270101074500 +0200" channel="sk1.delo.si">
-    <title lang="sl">Košarka (M): Efes - Barcelona, Evroliga 2026/27</title>
+    <title lang="sl">06:00 Košarka (M): Efes - Barcelona, Evroliga 2026/27</title>
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20270101074500 +0200" stop="20270101081500 +0200" channel="sk1.delo.si">
@@ -528,7 +528,7 @@
     <category lang="sl">Šport • Hokej</category>
   </programme>
   <programme start="20270101050000 +0200" stop="20270101070000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Košarka (M): Venezia - Tenerife, Eurocup 2026/2027, Skupina B</title>
+    <title lang="sl">05:00 Košarka (M): Venezia - Tenerife, Eurocup 2026/2027, Skupina B</title>
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20270101070000 +0200" stop="20270101080000 +0200" channel="sporttv1.delo.si">
@@ -572,7 +572,7 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20270101230000 +0200" stop="20270101234500 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">23:00 Hokej na ledu (M): Jesenice - Broncos, Alpska liga 2026/2027</title>
+    <title lang="sl">Hokej na ledu (M): Jesenice - Broncos, Alpska liga 2026/2027</title>
     <category lang="sl">Šport • Hokej</category>
   </programme>
   <programme start="20270101234500 +0200" stop="20270102001500 +0200" channel="sporttv1.delo.si">
