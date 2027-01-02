@@ -18,7 +18,7 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20270102050000 +0200" stop="20270102064500 +0200" channel="sk1.delo.si">
-    <title lang="sl">Košarka (M): Paris - Crvena zvezda, Evroliga 2026/27</title>
+    <title lang="sl">05:00 Košarka (M): Paris - Crvena zvezda, Evroliga 2026/27</title>
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20270102064500 +0200" stop="20270102071500 +0200" channel="sk1.delo.si">
@@ -82,7 +82,7 @@
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20270102224500 +0200" stop="20270102230000 +0200" channel="sk1.delo.si">
-    <title lang="sl">22:45 Košarka (M): Murcia - Joventut, Španska liga 2026/27</title>
+    <title lang="sl">Košarka (M): Murcia - Joventut, Španska liga 2026/27</title>
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20270102230000 +0200" stop="20270103004500 +0200" channel="sk1.delo.si">
@@ -512,7 +512,7 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20270102001500 +0200" stop="20270102011500 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">00:15 Nogomet: Bundesliga: Pregled 1. dela sezone</title>
+    <title lang="sl">Nogomet: Bundesliga: Pregled 1. dela sezone</title>
     <category lang="sl">Šport • Informativna oddaja</category>
   </programme>
   <programme start="20270102011500 +0200" stop="20270102031500 +0200" channel="sporttv1.delo.si">
@@ -524,7 +524,7 @@
     <category lang="sl">Šport • Košarka</category>
   </programme>
   <programme start="20270102050000 +0200" stop="20270102070000 +0200" channel="sporttv1.delo.si">
-    <title lang="sl">Nogomet (M): Kilmarnock - Rangers FC, Škotska liga 2026/2027</title>
+    <title lang="sl">05:00 Nogomet (M): Kilmarnock - Rangers FC, Škotska liga 2026/2027</title>
     <category lang="sl">Šport • Nogomet</category>
   </programme>
   <programme start="20270102070000 +0200" stop="20270102090000 +0200" channel="sporttv1.delo.si">
